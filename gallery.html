@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Smart Detail - Premium Auto Detailing</title>
+    <meta name="description" content="Smart Detail - Galeria zrealizowanych projektów detailingu samochodów i motocykli.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">SD</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">SD</span>
+                <span class="logo-text">Smart Detail</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#hero" class="nav-link">Start</a></li>
+                    <li><a href="index.html#about" class="nav-link">O nas</a></li>
+                    <li><a href="services.html" class="nav-link">Usługi</a></li>
+                    <li><a href="gallery.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:535501506" class="header-phone">
+                    <span class="phone-label">Zadzwoń</span>
+                    <span class="phone-number">535 501 506</span>
+                </a>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Gallery Hero -->
+    <section class="gallery-hero">
+        <div class="container">
+            <span class="section-label" data-aos="fade">Portfolio</span>
+            <h1 class="page-title" data-aos="fade" data-aos-delay="200">
+                Nasze <em>realizacje</em>
+            </h1>
+            <p class="page-desc" data-aos="fade" data-aos-delay="400">
+                Setki zadowolonych klientów. Dziesiątki przerobionych modeli.<br>
+                Oto efekty naszej pracy.
+            </p>
+        </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="gallery-section">
+        <div class="container">
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">Wszystkie</button>
+                <button class="gallery-filter" data-filter="sport">Sportowe</button>
+                <button class="gallery-filter" data-filter="premium">Premium</button>
+                <button class="gallery-filter" data-filter="suv">SUV</button>
+                <button class="gallery-filter" data-filter="motorcycle">Motocykle</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Item 1 -->
+                <div class="gallery-item gallery-large" data-category="sport" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?w=1200&q=80" alt="Lamborghini Huracan">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Sport</span>
+                        <h3 class="gallery-item-title">Lamborghini Huracan</h3>
+                        <span class="gallery-item-car">Korekta + Powłoka ceramiczna</span>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="gallery-item" data-category="premium" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Tesla Model S">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Premium</span>
+                        <h3 class="gallery-item-title">Tesla Model S</h3>
+                        <span class="gallery-item-car">Detailing kompletny</span>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="gallery-item" data-category="suv" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80" alt="BMW X5">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">SUV</span>
+                        <h3 class="gallery-item-title">BMW X5</h3>
+                        <span class="gallery-item-car">Korekta lakieru</span>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="gallery-item" data-category="sport" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="Porsche 911">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Sport</span>
+                        <h3 class="gallery-item-title">Porsche 911</h3>
+                        <span class="gallery-item-car">Powłoka ceramiczna</span>
+                    </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div class="gallery-item" data-category="premium" data-aos="fade-up" data-aos-delay="400">
+                    <img src="https://images.unsplash.com/photo-1600661653561-629509312ed2?w=800&q=80" alt="Mercedes S-Class">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Premium</span>
+                        <h3 class="gallery-item-title">Mercedes S-Class</h3>
+                        <span class="gallery-item-car">Detailing wnętrza</span>
+                    </div>
+                </div>
+
+                <!-- Item 6 -->
+                <div class="gallery-item gallery-large" data-category="sport" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?w=1200&q=80" alt="Jaguar F-Type">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Sport</span>
+                        <h3 class="gallery-item-title">Jaguar F-Type</h3>
+                        <span class="gallery-item-car">Korekta + Zabezpieczenie</span>
+                    </div>
+                </div>
+
+                <!-- Item 7 -->
+                <div class="gallery-item" data-category="suv" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?w=800&q=80" alt="Range Rover">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">SUV</span>
+                        <h3 class="gallery-item-title">Range Rover</h3>
+                        <span class="gallery-item-car">Powłoka ceramiczna</span>
+                    </div>
+                </div>
+
+                <!-- Item 8 -->
+                <div class="gallery-item" data-category="premium" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80" alt="Audi A8">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Premium</span>
+                        <h3 class="gallery-item-title">Audi A8</h3>
+                        <span class="gallery-item-car">Detailing kompletny</span>
+                    </div>
+                </div>
+
+                <!-- Item 9 -->
+                <div class="gallery-item" data-category="suv" data-aos="fade-up" data-aos-delay="300">
+                    <img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?w=800&q=80" alt="Porsche Cayenne">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">SUV</span>
+                        <h3 class="gallery-item-title">Porsche Cayenne</h3>
+                        <span class="gallery-item-car">Korekta + Powłoka</span>
+                    </div>
+                </div>
+
+                <!-- Item 10 -->
+                <div class="gallery-item gallery-large" data-category="motorcycle" data-aos="fade-up">
+                    <img src="https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?w=1200&q=80" alt="Ducati Panigale">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Motocykl</span>
+                        <h3 class="gallery-item-title">Ducati Panigale</h3>
+                        <span class="gallery-item-car">Detailing kompletny</span>
+                    </div>
+                </div>
+
+                <!-- Item 11 -->
+                <div class="gallery-item" data-category="motorcycle" data-aos="fade-up" data-aos-delay="100">
+                    <img src="https://images.unsplash.com/photo-1558981806-ec527fa84c39?w=800&q=80" alt="Harley-Davidson">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Motocykl</span>
+                        <h3 class="gallery-item-title">Harley-Davidson</h3>
+                        <span class="gallery-item-car">Pielęgnacja wnętrza</span>
+                    </div>
+                </div>
+
+                <!-- Item 12 -->
+                <div class="gallery-item" data-category="sport" data-aos="fade-up" data-aos-delay="200">
+                    <img src="https://images.unsplash.com/photo-1583121274602-3e2820c69888?w=800&q=80" alt="Audi RS6">
+                    <div class="gallery-item-overlay">
+                        <span class="gallery-item-category">Sport</span>
+                        <h3 class="gallery-item-title">Audi RS6</h3>
+                        <span class="gallery-item-car">Powłoka ceramiczna</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Chcesz, by Twoje auto<br>tak wyglądało?</h2>
+                <p class="cta-desc">Skontaktuj się z nami i umów wizytę. Zadbamy o Twój pojazd jak o własny.</p>
+                <a href="index.html#contact" class="btn btn-primary">Umów wizytę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-mark">SD</span>
+                    </a>
+                    <p class="footer-tagline">Twoje auto. Nasza pasja.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="index.html">Strona główna</a></li>
+                        <li><a href="services.html">Usługi</a></li>
+                        <li><a href="gallery.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li><a href="tel:535501506">535 501 506</a></li>
+                        <li>Wadowice + 30 km</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Detail. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Zamknij">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        <img src="" alt="Gallery" class="lightbox-img">
+    </div>
+
+    <script src="script.js"></script>
+    <script>
+        setTimeout(() => {
+            document.querySelector('.loader').classList.add('hidden');
+        }, 3000);
+    </script>
+</body>
+</html>

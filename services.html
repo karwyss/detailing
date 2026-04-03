@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Usługi | Smart Detail - Premium Auto Detailing</title>
+    <meta name="description" content="Smart Detail - Profesjonalny detailing samochodów i motocykli. Powłoki ceramiczne, korekta lakieru, ochrona premium.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="pages.css">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9C%A8%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-dot"></div>
+
+    <!-- Loader -->
+    <div class="loader">
+        <div class="loader-content">
+            <div class="loader-logo">SD</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark">SD</span>
+                <span class="logo-text">Smart Detail</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html#hero" class="nav-link">Start</a></li>
+                    <li><a href="index.html#about" class="nav-link">O nas</a></li>
+                    <li><a href="services.html" class="nav-link">Usługi</a></li>
+                    <li><a href="gallery.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="index.html#contact" class="nav-link">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="tel:535501506" class="header-phone">
+                    <span class="phone-label">Zadzwoń</span>
+                    <span class="phone-number">535 501 506</span>
+                </a>
+            </div>
+
+            <button class="mobile-toggle" id="mobile-toggle" aria-label="Menu">
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="page-hero-bg"></div>
+        <div class="page-hero-content">
+            <span class="section-label" data-aos="fade">Nasze usługi</span>
+            <h1 class="page-title" data-aos="fade" data-aos-delay="200">
+                Kompleksowa<br><em>opieka</em> nad Twoim autem
+            </h1>
+            <p class="page-desc" data-aos="fade" data-aos-delay="400">
+                Od basic detailingu po zaawansowane powłoki ceramiczne.<br>
+                Każda usługa wykonywana z niezwykłą precyzją.
+            </p>
+        </div>
+    </section>
+
+    <!-- Services Full -->
+    <section class="services-full">
+        <div class="container">
+            <!-- Service 1 -->
+            <div class="service-full-item" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1600661653561-629509312ed2?w=800&q=80" alt="Detailing zewnętrzny">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">01</span>
+                    <h2 class="service-full-title">Detailing zewnętrzny</h2>
+                    <p class="service-full-desc">Kompleksowa pielęgnacja zewnętrznej części pojazdu. Mycie ręczne, deksydacja, polerowanie i ochrona lakieru.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Co zawiera:</h4>
+                        <ul>
+                            <li>Mycie dwufazowe karoserii</li>
+                            <li>Deksydacja lakieru i felg</li>
+                            <li>Usuwanie osad z tworzyw</li>
+                            <li>Polerowanie ekspresowe</li>
+                            <li>Woskowanie i ochrona</li>
+                            <li>Czyszczenie progów i szczelin</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 800 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-full-item service-full-reverse" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1601362840469-51e4d8d58785?w=800&q=80" alt="Korekta lakieru">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">02</span>
+                    <h2 class="service-full-title">Korekta lakieru</h2>
+                    <p class="service-full-desc">Usuwanie rys, hologramów i niedoskonałości lakieru. Przywracamy oryginalną głębię i blask.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Rodzaje korekty:</h4>
+                        <ul>
+                            <li>Korekta jednoetapowa (refinish)</li>
+                            <li>Korekta dwuetapowa (multi-stage)</li>
+                            <li>Korekta wet-sanding</li>
+                            <li>Renowacja lakieru matowego</li>
+                            <li>Polerowanie lamp przednich i tylnich</li>
+                            <li>Ochrona po korekcie</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 1200 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-full-item" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1617788138017-80ad40651399?w=800&q=80" alt="Powłoki ceramiczne">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">03</span>
+                    <h2 class="service-full-title">Powłoki ceramiczne</h2>
+                    <p class="service-full-desc">Najnowocześniejsza ochrona lakieru. Hydrofobowość, ochrona przed UV, chemią i mikrozarysowaniami.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Rodzaje powłok:</h4>
+                        <ul>
+                            <li>Powłoka ceramiczna entry-level (1 rok)</li>
+                            <li>Powłoka premium (3 lata)</li>
+                            <li>Powłoka ceramiczna + quartz (5 lat)</li>
+                            <li>Ceramiczne zabezpieczenie felg</li>
+                            <li>Zabezpieczenie wnętrza (ceramic trim)</li>
+                            <li>Glass coating - ochrona szyb</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 2500 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+
+            <!-- Service 4 -->
+            <div class="service-full-item service-full-reverse" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=800&q=80" alt="Detailing wnętrza">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">04</span>
+                    <h2 class="service-full-title">Detailing wnętrza</h2>
+                    <p class="service-full-desc">Dogłębne czyszczenie i renowacja wnętrza pojazdu. Tapicerka, skóra, plastik i wszystkie elementy.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Co zawiera:</h4>
+                        <ul>
+                            <li>Pranie tapicerki materiałowej</li>
+                            <li>Czyszczenie i renowacja skóry</li>
+                            <li>Pranie dywaników gumowych</li>
+                            <li>Czyszczenie plastików i vinylu</li>
+                            <li>Pielęgnacja elementów drewnianych</li>
+                            <li>Ozonoowanie i odgrzybianie</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 600 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+
+            <!-- Service 5 -->
+            <div class="service-full-item" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?w=800&q=80" alt="Zabezpieczenia ochronne">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">05</span>
+                    <h2 class="service-full-title">Zabezpieczenia ochronne</h2>
+                    <p class="service-full-desc">Folie ochronne i trwałe zabezpieczenia powierzchni. Ochrona przed kamieniami, rysami i chemią.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Rodzaje zabezpieczeń:</h4>
+                        <ul>
+                            <li>Folie PPF (paint protection film)</li>
+                            <li>Zabezpieczenie strefy przedniej</li>
+                            <li>Ochrona progów i zderzaków</li>
+                            <li>Woski syntetyczne (sealanty)</li>
+                            <li>Zabezpieczenia podwozia</li>
+                            <li>Plan protection (ochrona na lata)</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 1500 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+
+            <!-- Service 6 -->
+            <div class="service-full-item service-full-reverse" data-aos="fade-up">
+                <div class="service-full-image">
+                    <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?w=800&q=80" alt="Detailing motocykli">
+                </div>
+                <div class="service-full-content">
+                    <span class="service-full-number">06</span>
+                    <h2 class="service-full-title">Detailing motocykli</h2>
+                    <p class="service-full-desc">Specjalistyczna pielęgnacja motocykli. Karoseria, wnętrze, elementy metalowe i skórzane.</p>
+                    
+                    <div class="service-full-includes">
+                        <h4>Co zawiera:</h4>
+                        <ul>
+                            <li>Pranie i ochrona karoserii</li>
+                            <li>Czyszczenie wnętrza (siedzenia, panele)</li>
+                            <li>Polerowanie elementów metalowych</li>
+                            <li>Pielęgnacja skóry (siodła, torby)</li>
+                            <li>Czyszczenie i ochrona opon</li>
+                            <li>Renowacja kokpitu</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="service-full-price">
+                        <span class="price-label">Cena</span>
+                        <span class="price-value">od 400 zł</span>
+                    </div>
+                    
+                    <a href="#contact" class="btn btn-primary">Zamów usługę</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="fade-up">
+                <h2 class="cta-title">Nie wiesz, która usługa<br>dla Twojego auta?</h2>
+                <p class="cta-desc">Umów bezpłatną wycenę - sprawdzimy stan Twojego pojazdu i dobierzemy idealne rozwiązanie.</p>
+                <a href="index.html#contact" class="btn btn-primary">Umów wycenę</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-mark">SD</span>
+                    </a>
+                    <p class="footer-tagline">Twoje auto. Nasza pasja.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Nawigacja</h4>
+                    <ul>
+                        <li><a href="index.html">Strona główna</a></li>
+                        <li><a href="services.html">Usługi</a></li>
+                        <li><a href="gallery.html">Portfolio</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Kontakt</h4>
+                    <ul>
+                        <li><a href="tel:535501506">535 501 506</a></li>
+                        <li>Wadowice + 30 km</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Smart Detail. Wszelkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        setTimeout(() => {
+            document.querySelector('.loader').classList.add('hidden');
+        }, 3000);
+    </script>
+</body>
+</html>
